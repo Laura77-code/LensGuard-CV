@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data
+data/raw/vid1.mp4
+data/raw/vid2.mp4
+data/raw/vid3.mp4
+data/raw/vid4.mp4
+data/raw/chessboard_*.avi
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep specific final outputs (override)
+!outputs/calibration/calibration_result.json
+!outputs/calibration/calibration_report.md
+!outputs/calibration/per_frame_errors.csv
+!outputs/figures/detection_summary_16.png
+!outputs/figures/chessboard_required_comparison.png
+!outputs/figures/frog_jump_summary.png
+!outputs/undistortion/frog_jump_demo.mp4
